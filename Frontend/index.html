@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>SmartFlow - Traffic Management</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <h2>🚦 SmartFlow</h2>
+      <ul>
+        <li>Dashboard</li>
+        <li>Route Optimizer</li>
+        <li>Analytics</li>
+        <li>Admin</li>
+      </ul>
+    </nav>
+
+    <header class="hero">
+      <h1>Smart Traffic Management System</h1>
+      <p>Reducing Congestion • Optimizing Signals • Lowering Emissions</p>
+    </header>
+
+    <section class="stats">
+      <div class="card">
+        <h3>Active Signals</h3>
+        <p>24</p>
+      </div>
+      <div class="card">
+        <h3>Congestion Level</h3>
+        <p>Moderate</p>
+      </div>
+      <div class="card">
+        <h3>CO₂ Saved Today</h3>
+        <p>120 kg</p>
+      </div>
+    </section>
+
+    <section class="route-section">
+      <h2>Route Optimizer</h2>
+
+      <div class="route-box">
+        <select id="source">
+          <option value="0">City Center</option>
+          <option value="1">Railway Station</option>
+          <option value="2">University</option>
+          <option value="3">Mall Road</option>
+          <option value="4">Airport</option>
+          <option value="5">Industrial Area</option>
+        </select>
+
+        <select id="destination">
+          <option value="0">City Center</option>
+          <option value="1">Railway Station</option>
+          <option value="2">University</option>
+          <option value="3">Mall Road</option>
+          <option value="4">Airport</option>
+          <option value="5">Industrial Area</option>
+        </select>
+
+        <button onclick="findRoute()">Find Best Route</button>
+      </div>
+
+      <h3 id="result"></h3>
+    </section>
+
+    <section class="analytics">
+      <h2>Traffic Analytics</h2>
+      <canvas id="trafficChart"></canvas>
+    </section>
+
+    <footer>
+      <p>© 2026 SmartFlow | Sustainable Cities Initiative</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
